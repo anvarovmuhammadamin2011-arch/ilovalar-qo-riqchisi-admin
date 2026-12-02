@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MBSI Admin</string>
+    <string name="address_title">Server manzili</string>
+    <string name="address_message">Admin serveringiz manzilini kiriting.</string>
+    <string name="address_hint">https://mbsi-server.onrender.com</string>
+    <string name="open">Ochish</string>
+    <string name="unreachable">Serverga ulanib bo\'lmadi. Manzilni tekshiring.</string>
+</resources>
