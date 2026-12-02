@@ -1,0 +1,6 @@
+build/
+dist/
+*.bak
+admin-activity.log
+curbox-admin-data.json
+curbox-admin-data.*.json
